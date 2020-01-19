@@ -1,6 +1,6 @@
 #Welcome to the Graphs wiki!
 
-![Uploading image 1.png…]()
+![image 1](https://user-images.githubusercontent.com/44636937/72686318-021f5980-3afc-11ea-98a6-7f379aff32cf.png)
 
 
 what is a directed graph?
