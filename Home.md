@@ -1,4 +1,4 @@
-### **Welcome to the Graphs wiki!**
+### **Welcome to the MyGame wiki!**
 
 ![image 1](https://user-images.githubusercontent.com/44636937/72686318-021f5980-3afc-11ea-98a6-7f379aff32cf.png)
 
