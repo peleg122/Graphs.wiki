@@ -1,4 +1,4 @@
-Welcome to the Graphs wiki!
+#Welcome to the Graphs wiki!
 
 ![Uploading image 1.png…]()
 
