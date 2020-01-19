@@ -15,9 +15,21 @@ The aforementioned definition does not allow a directed graph to have multiple a
 ### Weighted graph definition
 A weighted graph with ten vertices and twelve edges. A weighted graph or a network[9][10] is a graph in which a number (the weight) is assigned to each edge.[11] Such weights might represent for example costs, lengths or capacities, depending on the problem at hand. Such graphs arise in many contexts, for example in shortest path problems such as the traveling salesman problem.
 
+### The Game 
+This game has between 0 and 23 levels that each level is harder and harder, meaning more robots playing at once, bigger graph, and many more fruits to catch. There are two options to play the game one is a manual and one is automatic. The different between these two options are:
+* manual - when the player controls the robot by clicking the next node that the player wants the robot to go.
+* automatic - when the robot runs automatically using our algorithms of finding the shortest path to the fruits. 
+
 in the following pages you can read about each of the classes implementation:
 
 * nodeData
 * nodeEdge
 * DGraph
 * GraphAlgo
+* MyGameGUI
+* gameLogic 
+* Robot
+* Fuits
+* SimpleGameClient
+* KML_Logger
+
