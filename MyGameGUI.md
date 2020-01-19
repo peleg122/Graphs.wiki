@@ -29,10 +29,7 @@ This class draws the game, meaning the graph, robots, and fruits. As well as ent
 ### private int nextNodeRoute(int rid, int src, Graph_Algo g)
              - this method is the algorithm of the movement of each robot on the graph.
                using a graph algorithm class to find the shortest path for the robot to move
-               the shortest path algorithm is dijkstra,
-               hebrew explanation 
-(https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D_%D7%93%D7%99%D7%99%D7%A7%D7%A1%D7%98%D7%A8%D7%94).
-               english explanation(https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm).
+               the shortest path algorithm is dijkstra.
                @param rid this robot id.
                @param src this robot source node.
                @param g the graph
