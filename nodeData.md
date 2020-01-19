@@ -1,8 +1,8 @@
-[21:09, 1/19/2020] אמיר - מדמח : # This class representing the vertexes of a graph
+# This class representing the vertexes of a graph
  This interface represents the set of operations applicable on a 
   node (vertex) in a (directional) weighted graph.
 
-@author Amir Hoshen & Peleg Zoborovsky
+@author Amir Hoshen & Peleg Zoborovsky & Jessica Blau
 ## methods implementation
 
  ### public int getKey()
