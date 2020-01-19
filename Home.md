@@ -1,6 +1,7 @@
 Welcome to the Graphs wiki!
 
 
+
 what is a directed graph?
 In mathematics, and more specifically in graph theory, a directed graph (or digraph) is a graph that is made up of a set of vertices connected by edges, where the edges have a direction associated with them.
 
