@@ -34,3 +34,16 @@ This class draws the game, meaning the graph, robots, and fruits. As well as ent
                @param src this robot source node.
                @param g the graph
                @return
+
+### public void drawScore()
+            - drawing the score and time left for each scenario game
+              on the client graphic user interface while the game is still running.
+
+### public void refreshDraw()
+            -  refreshing the graphic user interface all game long
+               while the game is running the robots, score and time is always running or 
+               changing position on the graph, in order to see a clean client view we need to 
+               refresh it at all time.
+
+### public void run()
+            - defining the run method for this game thread
