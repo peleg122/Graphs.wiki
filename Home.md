@@ -1,5 +1,6 @@
 Welcome to the Graphs wiki!
 
+![Uploading image 1.png…]()
 
 
 what is a directed graph?
